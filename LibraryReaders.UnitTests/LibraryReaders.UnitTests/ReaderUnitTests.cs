@@ -1,7 +1,6 @@
 using LibraryReaders;
 using NUnit.Framework;
 using System;
-using System.Reflection.PortableExecutable;
 
 namespace LibraryReaders.UnitTests
 {
@@ -41,7 +40,7 @@ namespace LibraryReaders.UnitTests
 
             Assert.That(info[0], Is.EqualTo("Иван Петров"));
 
-            Assert.That(info[1].Contains("12345"), Is.True);
+            Assert.That(info[1].Contains("12345"),  Is.True);
         }
 
         private Reader CreateTestReader()
